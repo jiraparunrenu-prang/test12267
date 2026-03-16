@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Movie Website</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+font-family:sans-serif;
+}
+
+/* Banner */
+
+.banner{
+background:url("Banner.jpg") no-repeat;
+background-size:cover;
+background-position:center;
+height:400px;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+text-align:center;
+}
+
+.banner h1{
+background:rgba(0,0,0,0.5);
+padding:20px;
+border-radius:10px;
+}
+
+/* Movie Card */
+
+.card img{
+height:350px;
+object-fit:cover;
+}
+
+/* Footer */
+
+footer{
+background:#222;
+color:white;
+padding:30px;
+text-align:center;
+}
+
+footer img{
+width:40px;
+margin:10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+<div class="container">
+
+<a class="navbar-brand" href="#"> The Movie</a>
+
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item dropdown">
+
+<a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+ภาพยนตร์
+</a>
+
+<ul class="dropdown-menu">
+
+<li><a class="dropdown-item" href="#">ล้วงลับนักล้วง</a></li>
+<li><a class="dropdown-item" href="#">เซลล์ขยันพันธุ์เดือด</a></li>
+<li><a class="dropdown-item" href="#">Gundam Seed Freedom Special Edition</a></li>
+
+</ul>
+
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#about">เกี่ยวกับเรา</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#contact">ติดต่อเรา</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+
+<!-- Banner -->
+
+<section class="banner">
+
+<h1></h1>
+
+</section>
+
+
+
+<!-- Movie Section -->
+
+<div class="container mt-5">
+
+<h2 class="text-center mb-4">ภาพยนตร์แนะนำ</h2>
+
+<div class="row">
+
+<!-- Movie 1 -->
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="movie1.jpg" class="card-img-top">
+
+<div class="card-body text-center">
+
+<h5 class="card-title">ล้วงลับนักล้วง</h5>
+
+<button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#movie1">
+ดูรายละเอียด
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- Movie 2 -->
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="movie2.jpg" class="card-img-top">
+
+<div class="card-body text-center">
+
+<h5 class="card-title">เซลล์ขยันพันธุ์เดือด</h5>
+
+<button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#movie2">
+ดูรายละเอียด
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Movie 3 -->
+
+<div class="col-md-4">
+
+<div class="card">
+
+<img src="movie3.jpg" class="card-img-top">
+
+<div class="card-body text-center">
+
+<h5 class="card-title">Gundam Seed Freedom</h5>
+
+<button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#movie3">
+ดูรายละเอียด
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Modal 1 -->
+
+<div class="modal fade" id="movie1">
+
+<div class="modal-dialog">
+
+<div class="modal-content">
+
+<div class="modal-header">
+
+<h5 class="modal-title">ล้วงลับนักล้วง</h5>
+
+<button class="btn-close" data-bs-dismiss="modal"></button>
+
+</div>
+
+<div class="modal-body">
+
+<p><b>ผู้กำกับ:</b> John Doe</p>
+
+<p><b>นักแสดงนำ:</b> Actor A</p>
+
+<p><b>เนื้อเรื่อง:</b> เรื่องราวของโจรมืออาชีพที่วางแผนปล้นครั้งใหญ่</p>
+
+<img src="movie1.jpg" class="img-fluid">
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- Modal 2 -->
+
+<div class="modal fade" id="movie2">
+
+<div class="modal-dialog">
+
+<div class="modal-content">
+
+<div class="modal-header">
+
+<h5 class="modal-title">เซลล์ขยันพันธุ์เดือด</h5>
+
+<button class="btn-close" data-bs-dismiss="modal"></button>
+
+</div>
+
+<div class="modal-body">
+
+<p><b>ผู้กำกับ:</b> Jane Smith</p>
+
+<p><b>นักแสดงนำ:</b> Actor B</p>
+
+<p><b>เนื้อเรื่อง:</b> การต่อสู้ของเซลล์ในร่างกายเพื่อปกป้องมนุษย์</p>
+
+<img src="movie2.jpg" class="img-fluid">
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- Modal 3 -->
+
+<div class="modal fade" id="movie3">
+
+<div class="modal-dialog">
+
+<div class="modal-content">
+
+<div class="modal-header">
+
+<h5 class="modal-title">Gundam Seed Freedom</h5>
+
+<button class="btn-close" data-bs-dismiss="modal"></button>
+
+</div>
+
+<div class="modal-body">
+
+<p><b>ผู้กำกับ:</b> Director X</p>
+
+<p><b>นักแสดงนำ:</b> Character A</p>
+
+<p><b>เนื้อเรื่อง:</b> การต่อสู้ของหุ่นยนต์ Gundam เพื่อปกป้องโลก</p>
+
+<img src="movie3.jpg" class="img-fluid">
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- About -->
+
+<div class="container mt-5" id="about">
+
+<h2 class="text-center mb-3">เกี่ยวกับเรา</h2>
+
+<p class="text-center">
+
+เว็บไซต์นี้จัดทำขึ้นเพื่อแนะนำภาพยนตร์ที่น่าสนใจ  
+
+</p>
+
+</div>
+
+
+
+<!-- Contact -->
+
+<div class="container mt-5" id="contact">
+
+<h2 class="text-center mb-4">ติดต่อเรา</h2>
+
+<form>
+
+<div class="mb-3">
+
+<label>ชื่อ-นามสกุล</label>
+
+<input type="text" class="form-control">
+
+</div>
+
+<div class="mb-3">
+
+<label>อีเมล</label>
+
+<input type="email" class="form-control">
+
+</div>
+
+<div class="mb-3">
+
+<label>ข้อความ</label>
+
+<textarea class="form-control"></textarea>
+
+</div>
+
+<button class="btn btn-success">ส่งข้อมูล</button>
+
+</form>
+
+</div>
+
+
+
+<!-- Footer -->
+
+<footer class="mt-5">
+
+<p>© 2025 Movie By 68088395 Jirapa Ruenrenu</p>
+
+<div class="social">
+
+<a href="https://line.me/ti/p/kfPvha1P9P" target="_blank">
+<img src="https://cdn-icons-png.flaticon.com/512/124/124034.png" alt="Line">
+</a>
+
+<a href="https://www.facebook.com/share/14KDVPtQJ9d/?mibextid=wwXIfr" target="_blank">
+<img src="https://cdn-icons-png.flaticon.com/512/124/124010.png" alt="Facebook">
+</a>
+
+<a href="https://www.instagram.com/samurfs_?igsh=MW9ib3BuMzl6ZzZjaw%3D%3D&utm_source=qr" target="_blank">
+<img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
+</a>
+
+</div>
+</footer>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
